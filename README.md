@@ -1,6 +1,6 @@
-## Sebastian Garcia ~ Software Engineer
+## Sebastian Garcia ~ Solutions Architect
 
-Software Engineer building agentic systems from Lima, Peru.
+Solutions Architect building agentic systems on AWS, based in Lima, Peru.
 
 Currently shipping production AI retrieval systems at TRANZACT.
 
@@ -8,9 +8,9 @@ Currently shipping production AI retrieval systems at TRANZACT.
 
 ### What I build
 
-- [NotchFX](https://github.com/sebastian-rgv/NotchFX) · Convierte la muesca de tu MacBook en una isla dinámica viva: temporizadores, alertas de batería y más, con física real y gestos naturales
-- [Desku](https://github.com/sebastian-rgv/desku) · Reúne en un solo lugar las promociones de comercios según tu tarjeta: scraping de BCP, Interbank y Falabella, normalizado en SQLite con índice en memoria O(1)
-- [QuartoPress](https://github.com/sebastian-rgv/quartopress) · Convierte `.qmd`/`.md` a HTML, PDF y notebooks Jupyter, 100% en el navegador con Pandoc (WASM)
+- [NotchFX](https://github.com/sebastian-rgv/NotchFX) · Turns your MacBook notch into a living dynamic island: timers, battery alerts and more, with real physics and natural gestures
+- [Desku](https://github.com/sebastian-rgv/desku) · Every merchant promo in one place, matched to your card: scrapes BCP, Interbank and Falabella, normalizes them into SQLite and indexes each promo in an in-memory O(1) cache
+- [QuartoPress](https://github.com/sebastian-rgv/quartopress) · Converts `.qmd`/`.md` into HTML, PDF and Jupyter notebooks, 100% in the browser with Pandoc (WASM)
 - [TZ Flows](https://github.com/sebastian-rgv/tz-flows) · CLI toolkit that turns repetitive engineering work into reusable YAML workflows
 
 ### Latest writing
